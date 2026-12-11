@@ -1,0 +1,43 @@
+nohup: 忽略输入
+NULL
+
+============================================================
+01. LOAD INPUTS
+============================================================
+TYPE_ILS_MAT file: /home/database/data/inferX/frontal_cortex/scATAC/rds/inferloop_TYPE_ILS_MAT.rds 
+COUNT_ALL file: /home/database/data/inferX/frontal_cortex/scATAC/rds/COUNT_ALL.rds 
+CONNS_ALL file: /home/database/data/inferX/frontal_cortex/scATAC/rds/CONNS_ALL.rds 
+Benchmark pairs with non-zero scHi-C signal: 980007 
+Cell types: AS, MG, NE, NI, OD, OP 
+
+============================================================
+02. RUN SIGMOID A/B SENSITIVITY
+============================================================
+Grid: A0.3_B5 
+Grid: A0.4_B5 
+Grid: A0.5_B5 
+Grid: A0.6_B5 
+Grid: A0.7_B5 
+Grid: A0.3_B10 
+Grid: A0.4_B10 
+Grid: A0.5_B10 
+Grid: A0.6_B10 
+Grid: A0.7_B10 
+Grid: A0.3_B15 
+Grid: A0.4_B15 
+Grid: A0.5_B15 
+Grid: A0.6_B15 
+Grid: A0.7_B15 
+Grid: A0.3_B20 
+Grid: A0.4_B20 
+Grid: A0.5_B20 
+Grid: A0.6_B20 
+Grid: A0.7_B20 
+
+============================================================
+03. SAVE OUTPUTS
+============================================================
+Finished LLS sigmoid A/B sensitivity.
+Summary TSV: /home/yanzijun/ZF/scr/R1C8/sigmoid_AB_sensitivity/LLS/02_LLS_sigmoid_AB_sensitivity_summary.tsv
+Cor matrices RDS: /home/yanzijun/ZF/scr/R1C8/sigmoid_AB_sensitivity/LLS/02_LLS_sigmoid_AB_sensitivity_cor_matrices.rds
+Summary TXT: /home/yanzijun/ZF/scr/R1C8/sigmoid_AB_sensitivity/LLS/02_LLS_sigmoid_AB_sensitivity_summary.txt

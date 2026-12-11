@@ -1,0 +1,67 @@
+
+############################################################
+## Load InferC source and input data
+############################################################
+hash-2.2.6.3 provided by Decision Patterns
+
+
+############################################################
+## Prepare base InferC loop scores
+############################################################
+  Trying ranked records: 200000
+[1] "sorting ends of each loop..."
+[1] "hashing..."
+[1] "getting unique loop..."
+[1] "1 / 200000"
+[1] "50001 / 200000"
+[1] "100001 / 200000"
+[1] "150001 / 200000"
+[1] "Number of unique loops: 100000"
+[1] "finished!"
+[1] "hashing..."
+[1] "calculating GLS & LLS..."
+[1] "1 / 100000"
+[1] "10001 / 100000"
+[1] "20001 / 100000"
+[1] "30001 / 100000"
+[1] "40001 / 100000"
+[1] "50001 / 100000"
+[1] "60001 / 100000"
+[1] "70001 / 100000"
+[1] "80001 / 100000"
+[1] "90001 / 100000"
+[1] "utilizing weight..."
+[1] "finished!"
+
+############################################################
+## Run sigmoid A/B grid
+############################################################
+Sigmoid grid: A0.3_B5
+Sigmoid grid: A0.4_B5
+Sigmoid grid: A0.5_B5
+Sigmoid grid: A0.6_B5
+Sigmoid grid: A0.7_B5
+Sigmoid grid: A0.3_B10
+Sigmoid grid: A0.4_B10
+Sigmoid grid: A0.5_B10
+Sigmoid grid: A0.6_B10
+Sigmoid grid: A0.7_B10
+Sigmoid grid: A0.3_B15
+Sigmoid grid: A0.4_B15
+Sigmoid grid: A0.5_B15
+Sigmoid grid: A0.6_B15
+Sigmoid grid: A0.7_B15
+Sigmoid grid: A0.3_B20
+Sigmoid grid: A0.4_B20
+Sigmoid grid: A0.5_B20
+Sigmoid grid: A0.6_B20
+Sigmoid grid: A0.7_B20
+
+############################################################
+## Save outputs
+############################################################
+Finished sigmoid A/B sensitivity.
+Summary TSV: /home/yanzijun/ZF/scr/R1C8/sigmoid_AB_sensitivity/03_devscore_sigmoid_AB_sensitivity_summary.tsv
+Loop TSV: /home/yanzijun/ZF/scr/R1C8/sigmoid_AB_sensitivity/03_devscore_sigmoid_AB_sensitivity_loop_summary.tsv
+Summary TXT: /home/yanzijun/ZF/scr/R1C8/sigmoid_AB_sensitivity/03_devscore_sigmoid_AB_sensitivity_summary.txt
+RDS: /home/yanzijun/ZF/scr/R1C8/sigmoid_AB_sensitivity/03_devscore_sigmoid_AB_sensitivity_scores.rds

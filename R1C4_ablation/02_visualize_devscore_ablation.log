@@ -1,0 +1,11 @@
+Warning message:
+In plot_panel_ab(panel4_png, "png", methods_4) :
+  Cairo PNG device is unavailable; skipping PNG output: /home/yanzijun/ZF/scr/R1C4/02_devscore_ablation_panelAB_4methods.png
+Warning message:
+In plot_panel_ab(panel3_png, "png", methods_3) :
+  Cairo PNG device is unavailable; skipping PNG output: /home/yanzijun/ZF/scr/R1C4/02_devscore_ablation_panelAB_no_anchor.png
+Four-method panel PDF: /home/yanzijun/ZF/scr/R1C4/02_devscore_ablation_panelAB_4methods.pdf
+Four-method panel PNG: /home/yanzijun/ZF/scr/R1C4/02_devscore_ablation_panelAB_4methods.png
+No-anchor panel PDF: /home/yanzijun/ZF/scr/R1C4/02_devscore_ablation_panelAB_no_anchor.pdf
+No-anchor panel PNG: /home/yanzijun/ZF/scr/R1C4/02_devscore_ablation_panelAB_no_anchor.png
+Plotting table: /home/yanzijun/ZF/scr/R1C4/02_devscore_ablation_plotting_table.tsv

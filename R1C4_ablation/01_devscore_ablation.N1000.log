@@ -1,0 +1,115 @@
+
+############################################################
+## Load InferC source and input data
+############################################################
+hash-2.2.6.3 provided by Decision Patterns
+
+conns: 30005702 x 3
+AGG$agg: 304034 x 1000
+cells: 39235
+PhyloP: 304034 x 6
+
+############################################################
+## Select universes
+############################################################
+Selecting original universe: rank(GLS) + rank(PhyloP pair).
+[1] "sorting ends of each loop..."
+[1] "hashing..."
+[1] "getting unique loop..."
+[1] "1 / 200000"
+[1] "50001 / 200000"
+[1] "100001 / 200000"
+[1] "150001 / 200000"
+[1] "Number of unique loops: 100000"
+[1] "finished!"
+Selecting GLS-only universe with matched unique-loop count.
+  Trying top GLS records: 200000
+[1] "sorting ends of each loop..."
+[1] "hashing..."
+[1] "getting unique loop..."
+[1] "1 / 200000"
+[1] "50001 / 200000"
+[1] "100001 / 200000"
+[1] "150001 / 200000"
+[1] "Number of unique loops: 100000"
+[1] "finished!"
+
+############################################################
+## Calculate LLS
+############################################################
+Using existing original LLS.rds for Original universe.
+[1] "hashing..."
+[1] "calculating GLS & LLS..."
+[1] "1 / 100000"
+[1] "10001 / 100000"
+[1] "20001 / 100000"
+[1] "30001 / 100000"
+[1] "40001 / 100000"
+[1] "50001 / 100000"
+[1] "60001 / 100000"
+[1] "70001 / 100000"
+[1] "80001 / 100000"
+[1] "90001 / 100000"
+[1] "utilizing weight..."
+[1] "finished!"
+
+############################################################
+## Calculate ablation scores
+############################################################
+
+############################################################
+## Run permutation controls
+############################################################
+  Original / peak permutations 1-100 / 1000
+  Original / peak permutations 101-200 / 1000
+  Original / peak permutations 201-300 / 1000
+  Original / peak permutations 301-400 / 1000
+  Original / peak permutations 401-500 / 1000
+  Original / peak permutations 501-600 / 1000
+  Original / peak permutations 601-700 / 1000
+  Original / peak permutations 701-800 / 1000
+  Original / peak permutations 801-900 / 1000
+  Original / peak permutations 901-1000 / 1000
+  Original / anchor_pair permutations 1-100 / 1000
+  Original / anchor_pair permutations 101-200 / 1000
+  Original / anchor_pair permutations 201-300 / 1000
+  Original / anchor_pair permutations 301-400 / 1000
+  Original / anchor_pair permutations 401-500 / 1000
+  Original / anchor_pair permutations 501-600 / 1000
+  Original / anchor_pair permutations 601-700 / 1000
+  Original / anchor_pair permutations 701-800 / 1000
+  Original / anchor_pair permutations 801-900 / 1000
+  Original / anchor_pair permutations 901-1000 / 1000
+  GLS_only / peak permutations 1-100 / 1000
+  GLS_only / peak permutations 101-200 / 1000
+  GLS_only / peak permutations 201-300 / 1000
+  GLS_only / peak permutations 301-400 / 1000
+  GLS_only / peak permutations 401-500 / 1000
+  GLS_only / peak permutations 501-600 / 1000
+  GLS_only / peak permutations 601-700 / 1000
+  GLS_only / peak permutations 701-800 / 1000
+  GLS_only / peak permutations 801-900 / 1000
+  GLS_only / peak permutations 901-1000 / 1000
+  GLS_only / anchor_pair permutations 1-100 / 1000
+  GLS_only / anchor_pair permutations 101-200 / 1000
+  GLS_only / anchor_pair permutations 201-300 / 1000
+  GLS_only / anchor_pair permutations 301-400 / 1000
+  GLS_only / anchor_pair permutations 401-500 / 1000
+  GLS_only / anchor_pair permutations 501-600 / 1000
+  GLS_only / anchor_pair permutations 601-700 / 1000
+  GLS_only / anchor_pair permutations 701-800 / 1000
+  GLS_only / anchor_pair permutations 801-900 / 1000
+  GLS_only / anchor_pair permutations 901-1000 / 1000
+
+############################################################
+## Calculate empirical P values
+############################################################
+
+############################################################
+## Save outputs
+############################################################
+Finished R1C4 developmental-score ablation.
+Summary: /home/yanzijun/ZF/scr/R1C4/01_devscore_ablation_summary.tsv
+Permutation: /home/yanzijun/ZF/scr/R1C4/01_devscore_ablation_permutation.tsv
+Empirical P values: /home/yanzijun/ZF/scr/R1C4/01_devscore_ablation_empirical_p.tsv
+RDS: /home/yanzijun/ZF/scr/R1C4/01_devscore_ablation_scores.rds

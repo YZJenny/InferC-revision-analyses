@@ -1,0 +1,202 @@
+nohup: 忽略输入
+载入需要的程辑包：monocle
+载入需要的程辑包：Biobase
+载入需要的程辑包：BiocGenerics
+
+载入程辑包：‘BiocGenerics’
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, setdiff, sort,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+载入需要的程辑包：ggplot2
+载入需要的程辑包：VGAM
+载入需要的程辑包：stats4
+载入需要的程辑包：splines
+载入需要的程辑包：DDRTree
+载入需要的程辑包：irlba
+载入需要的程辑包：Gviz
+载入需要的程辑包：S4Vectors
+
+载入程辑包：‘S4Vectors’
+
+The following objects are masked from ‘package:Matrix’:
+
+    expand, unname
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+载入需要的程辑包：IRanges
+载入需要的程辑包：GenomicRanges
+载入需要的程辑包：GenomeInfoDb
+载入需要的程辑包：grid
+Warning message:
+程辑包‘Gviz’是用R版本4.2.2 来建造的 
+
+############################################################
+## Load InferC source and input data
+############################################################
+hash-2.2.6.3 provided by Decision Patterns
+
+
+载入程辑包：'hash'
+
+The following objects are masked from 'package:Gviz':
+
+    values, values<-
+
+The following objects are masked from 'package:GenomicRanges':
+
+    values, values<-
+
+The following objects are masked from 'package:S4Vectors':
+
+    values, values<-
+
+
+############################################################
+## Run window sensitivity
+############################################################
+Window: 250000
+Using precomputed conns for window 250000: /home/yanzijun/ZF/scr/R1C8/window_sensitivity/window_conns/ciceroFrame_conns_D_window250000.rds
+  Trying ranked records: 200000
+[1] "sorting ends of each loop..."
+[1] "hashing..."
+[1] "getting unique loop..."
+[1] "1 / 200000"
+[1] "50001 / 200000"
+[1] "100001 / 200000"
+[1] "150001 / 200000"
+[1] "Number of unique loops: 100000"
+[1] "finished!"
+[1] "hashing..."
+[1] "calculating GLS & LLS..."
+[1] "1 / 100000"
+[1] "10001 / 100000"
+[1] "20001 / 100000"
+[1] "30001 / 100000"
+[1] "40001 / 100000"
+[1] "50001 / 100000"
+[1] "60001 / 100000"
+[1] "70001 / 100000"
+[1] "80001 / 100000"
+[1] "90001 / 100000"
+[1] "utilizing weight..."
+[1] "finished!"
+Window: 500000
+Using precomputed conns for window 500000: /home/database/data/inferX/humanBrainDev/scMulti/rds/ciceroFrame_conns_D.rds
+  Trying ranked records: 200000
+[1] "sorting ends of each loop..."
+[1] "hashing..."
+[1] "getting unique loop..."
+[1] "1 / 200000"
+[1] "50001 / 200000"
+[1] "100001 / 200000"
+[1] "150001 / 200000"
+[1] "Number of unique loops: 100000"
+[1] "finished!"
+[1] "hashing..."
+[1] "calculating GLS & LLS..."
+[1] "1 / 100000"
+[1] "10001 / 100000"
+[1] "20001 / 100000"
+[1] "30001 / 100000"
+[1] "40001 / 100000"
+[1] "50001 / 100000"
+[1] "60001 / 100000"
+[1] "70001 / 100000"
+[1] "80001 / 100000"
+[1] "90001 / 100000"
+[1] "utilizing weight..."
+[1] "finished!"
+Window: 750000
+Using atac_mat peak names to build genome.df.
+Generating Cicero CDS from ATAC matrix and coordinates for window 750000.
+[1] "step01: prepare input..."
+Overlap QC metrics:
+Cells per bin: 50
+Maximum shared cells bin-bin: 44
+Mean shared cells bin-bin: 0.593831559970009
+Median shared cells bin-bin: 0
+[1] "step02: run ciceroFrame..."
+[1] "go"
+  Trying ranked records: 200000
+[1] "sorting ends of each loop..."
+[1] "hashing..."
+[1] "getting unique loop..."
+[1] "1 / 200000"
+[1] "50001 / 200000"
+[1] "100001 / 200000"
+[1] "150001 / 200000"
+[1] "Number of unique loops: 100000"
+[1] "finished!"
+[1] "hashing..."
+[1] "calculating GLS & LLS..."
+[1] "1 / 100000"
+[1] "10001 / 100000"
+[1] "20001 / 100000"
+[1] "30001 / 100000"
+[1] "40001 / 100000"
+[1] "50001 / 100000"
+[1] "60001 / 100000"
+[1] "70001 / 100000"
+[1] "80001 / 100000"
+[1] "90001 / 100000"
+[1] "utilizing weight..."
+[1] "finished!"
+Window: 1000000
+Using precomputed conns for window 1000000: /home/yanzijun/ZF/scr/R1C8/window_sensitivity/window_conns/ciceroFrame_conns_D_window1000000.rds
+  Trying ranked records: 200000
+[1] "sorting ends of each loop..."
+[1] "hashing..."
+[1] "getting unique loop..."
+[1] "1 / 200000"
+[1] "50001 / 200000"
+[1] "100001 / 200000"
+[1] "150001 / 200000"
+[1] "Number of unique loops: 100000"
+[1] "finished!"
+[1] "hashing..."
+[1] "calculating GLS & LLS..."
+[1] "1 / 100000"
+[1] "10001 / 100000"
+[1] "20001 / 100000"
+[1] "30001 / 100000"
+[1] "40001 / 100000"
+[1] "50001 / 100000"
+[1] "60001 / 100000"
+[1] "70001 / 100000"
+[1] "80001 / 100000"
+[1] "90001 / 100000"
+[1] "utilizing weight..."
+[1] "finished!"
+Warning messages:
+1: In eval(quote(list(...)), env) : 强制改变过程中产生了NA
+2: In asMethod(object) :
+  sparse->dense coercion: allocating vector of size 11.3 GiB
+
+############################################################
+## Save outputs
+############################################################
+Finished candidate window sensitivity.
+Summary TSV: /home/yanzijun/ZF/scr/R1C8/window_sensitivity/05_devscore_window_sensitivity_summary.tsv
+Loop TSV: /home/yanzijun/ZF/scr/R1C8/window_sensitivity/05_devscore_window_sensitivity_loop_summary.tsv
+Summary TXT: /home/yanzijun/ZF/scr/R1C8/window_sensitivity/05_devscore_window_sensitivity_summary.txt
+RDS: /home/yanzijun/ZF/scr/R1C8/window_sensitivity/05_devscore_window_sensitivity_scores.rds

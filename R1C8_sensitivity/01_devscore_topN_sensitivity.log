@@ -1,0 +1,133 @@
+
+############################################################
+## Load InferC source and input data
+############################################################
+hash-2.2.6.3 provided by Decision Patterns
+
+
+############################################################
+## Run top-N sensitivity
+############################################################
+Top unique loops: 50000
+  Trying ranked records: 1e+05
+[1] "sorting ends of each loop..."
+[1] "hashing..."
+[1] "getting unique loop..."
+[1] "1 / 100000"
+[1] "50001 / 100000"
+[1] "Number of unique loops: 50000"
+[1] "finished!"
+[1] "hashing..."
+[1] "calculating GLS & LLS..."
+[1] "1 / 50000"
+[1] "10001 / 50000"
+[1] "20001 / 50000"
+[1] "30001 / 50000"
+[1] "40001 / 50000"
+[1] "utilizing weight..."
+[1] "finished!"
+Top unique loops: 100000
+  Trying ranked records: 2e+05
+[1] "sorting ends of each loop..."
+[1] "hashing..."
+[1] "getting unique loop..."
+[1] "1 / 200000"
+[1] "50001 / 200000"
+[1] "100001 / 200000"
+[1] "150001 / 200000"
+[1] "Number of unique loops: 100000"
+[1] "finished!"
+[1] "hashing..."
+[1] "calculating GLS & LLS..."
+[1] "1 / 100000"
+[1] "10001 / 100000"
+[1] "20001 / 100000"
+[1] "30001 / 100000"
+[1] "40001 / 100000"
+[1] "50001 / 100000"
+[1] "60001 / 100000"
+[1] "70001 / 100000"
+[1] "80001 / 100000"
+[1] "90001 / 100000"
+[1] "utilizing weight..."
+[1] "finished!"
+Top unique loops: 150000
+  Trying ranked records: 3e+05
+[1] "sorting ends of each loop..."
+[1] "hashing..."
+[1] "getting unique loop..."
+[1] "1 / 300000"
+[1] "50001 / 300000"
+[1] "100001 / 300000"
+[1] "150001 / 300000"
+[1] "200001 / 300000"
+[1] "250001 / 300000"
+[1] "Number of unique loops: 150000"
+[1] "finished!"
+[1] "hashing..."
+[1] "calculating GLS & LLS..."
+[1] "1 / 150000"
+[1] "10001 / 150000"
+[1] "20001 / 150000"
+[1] "30001 / 150000"
+[1] "40001 / 150000"
+[1] "50001 / 150000"
+[1] "60001 / 150000"
+[1] "70001 / 150000"
+[1] "80001 / 150000"
+[1] "90001 / 150000"
+[1] "100001 / 150000"
+[1] "110001 / 150000"
+[1] "120001 / 150000"
+[1] "130001 / 150000"
+[1] "140001 / 150000"
+[1] "utilizing weight..."
+[1] "finished!"
+Top unique loops: 200000
+  Trying ranked records: 4e+05
+[1] "sorting ends of each loop..."
+[1] "hashing..."
+[1] "getting unique loop..."
+[1] "1 / 400000"
+[1] "50001 / 400000"
+[1] "100001 / 400000"
+[1] "150001 / 400000"
+[1] "200001 / 400000"
+[1] "250001 / 400000"
+[1] "300001 / 400000"
+[1] "350001 / 400000"
+[1] "Number of unique loops: 200000"
+[1] "finished!"
+[1] "hashing..."
+[1] "calculating GLS & LLS..."
+[1] "1 / 200000"
+[1] "10001 / 200000"
+[1] "20001 / 200000"
+[1] "30001 / 200000"
+[1] "40001 / 200000"
+[1] "50001 / 200000"
+[1] "60001 / 200000"
+[1] "70001 / 200000"
+[1] "80001 / 200000"
+[1] "90001 / 200000"
+[1] "100001 / 200000"
+[1] "110001 / 200000"
+[1] "120001 / 200000"
+[1] "130001 / 200000"
+[1] "140001 / 200000"
+[1] "150001 / 200000"
+[1] "160001 / 200000"
+[1] "170001 / 200000"
+[1] "180001 / 200000"
+[1] "190001 / 200000"
+[1] "utilizing weight..."
+[1] "finished!"
+
+############################################################
+## Save outputs
+############################################################
+Finished top-N developmental-score sensitivity.
+Summary TSV: /home/yanzijun/ZF/scr/R1C8/topN_sensitivity/01_devscore_topN_sensitivity_summary.tsv
+Loop TSV: /home/yanzijun/ZF/scr/R1C8/topN_sensitivity/01_devscore_topN_sensitivity_loop_summary.tsv
+Summary TXT: /home/yanzijun/ZF/scr/R1C8/topN_sensitivity/01_devscore_topN_sensitivity_summary.txt
+RDS: /home/yanzijun/ZF/scr/R1C8/topN_sensitivity/01_devscore_topN_sensitivity_scores.rds

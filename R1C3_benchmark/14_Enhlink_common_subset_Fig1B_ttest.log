@@ -1,0 +1,89 @@
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+6: Setting LC_PAPER failed, using "C" 
+7: Setting LC_MEASUREMENT failed, using "C" 
+NULL
+
+============================================================
+01. LOAD FIG. 1B COR MATRIX
+============================================================
+COR rows: AS, MG, NE, NI, OD, OP, ALL 
+COR columns: InferC, Cicero, Pearson, Spearman, ArchR, Enhlink 
+                                  scope   method n_rows mean_value   sd_value
+InferC           all_rows_including_ALL   InferC      7 0.13217594 0.04387779
+Cicero           all_rows_including_ALL   Cicero      7 0.09736874 0.03100862
+Pearson          all_rows_including_ALL  Pearson      7 0.09050244 0.02773179
+Spearman         all_rows_including_ALL Spearman      7 0.08990802 0.02693774
+ArchR            all_rows_including_ALL    ArchR      7 0.07420460 0.02256596
+Enhlink          all_rows_including_ALL  Enhlink      7 0.07112756 0.02478079
+InferC1   cell_types_only_excluding_ALL   InferC      6 0.11980915 0.03202557
+Cicero1   cell_types_only_excluding_ALL   Cicero      6 0.08924137 0.02447420
+Pearson1  cell_types_only_excluding_ALL  Pearson      6 0.08316657 0.02169831
+Spearman1 cell_types_only_excluding_ALL Spearman      6 0.08265901 0.02072115
+ArchR1    cell_types_only_excluding_ALL    ArchR      6 0.06882322 0.01917834
+Enhlink1  cell_types_only_excluding_ALL  Enhlink      6 0.06410140 0.01795055
+           min_value  max_value
+InferC    0.08248411 0.20637668
+Cicero    0.05764027 0.14613296
+Pearson   0.05889748 0.13451764
+Spearman  0.05656821 0.13340207
+ArchR     0.04846972 0.10649293
+Enhlink   0.04230175 0.11328456
+InferC1   0.08248411 0.17279273
+Cicero1   0.05764027 0.13300679
+Pearson1  0.05889748 0.12343993
+Spearman1 0.05656821 0.11467822
+ArchR1    0.04846972 0.10508495
+Enhlink1  0.04230175 0.08783587
+                           scope compared_method n_rows inferc_mean method_mean
+1         all_rows_including_ALL          Cicero      7   0.1321759  0.09736874
+2         all_rows_including_ALL         Pearson      7   0.1321759  0.09050244
+3         all_rows_including_ALL        Spearman      7   0.1321759  0.08990802
+4         all_rows_including_ALL           ArchR      7   0.1321759  0.07420460
+5         all_rows_including_ALL         Enhlink      7   0.1321759  0.07112756
+6  cell_types_only_excluding_ALL          Cicero      6   0.1198091  0.08924137
+7  cell_types_only_excluding_ALL         Pearson      6   0.1198091  0.08316657
+8  cell_types_only_excluding_ALL        Spearman      6   0.1198091  0.08265901
+9  cell_types_only_excluding_ALL           ArchR      6   0.1198091  0.06882322
+10 cell_types_only_excluding_ALL         Enhlink      6   0.1198091  0.06410140
+   mean_difference_inferc_minus_method sd_difference se_difference
+1                           0.03480720    0.01583497   0.005985057
+2                           0.04167350    0.01779655   0.006726465
+3                           0.04226792    0.01748223   0.006607663
+4                           0.05797133    0.03046146   0.011513351
+5                           0.06104837    0.01990917   0.007524958
+6                           0.03056778    0.01224439   0.004998753
+7                           0.03664257    0.01294045   0.005282915
+8                           0.03715013    0.01211379   0.004945434
+9                           0.05098593    0.02652538   0.010828941
+10                          0.05570775    0.01536434   0.006272465
+   t_statistic_two_sided df p_value_two_sided p_value_inferc_greater
+1               5.815683  6      0.0011353772           5.676886e-04
+2               6.195453  6      0.0008146755           4.073378e-04
+3               6.396803  6      0.0006874944           3.437472e-04
+4               5.035140  6      0.0023682191           1.184110e-03
+5               8.112786  6      0.0001882416           9.412082e-05
+6               6.115081  5      0.0016953834           8.476917e-04
+7               6.936052  5      0.0009562651           4.781325e-04
+8               7.512008  5      0.0006613159           3.306579e-04
+9               4.708302  5      0.0052976488           2.648824e-03
+10              8.881317  5      0.0003010671           1.505335e-04
+
+============================================================
+02. SAVE OUTPUTS
+============================================================
+Fig. 1B method mean TSV: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/14_Enhlink_common_subset_Fig1B_method_means.tsv 
+Fig. 1B paired t-test TSV: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/14_Enhlink_common_subset_Fig1B_paired_ttest.tsv 
+Summary: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/14_Enhlink_common_subset_Fig1B_ttest_summary.txt 
+
+============================================================
+14_Enhlink_common_subset_Fig1B_ttest.R FINISHED
+============================================================
+sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)

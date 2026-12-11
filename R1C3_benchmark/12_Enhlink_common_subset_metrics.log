@@ -1,0 +1,171 @@
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+6: Setting LC_PAPER failed, using "C" 
+7: Setting LC_MEASUREMENT failed, using "C" 
+NULL
+
+============================================================
+01. CHECK INPUTS
+============================================================
+Candidate file: /home/database/data/inferX/frontal_cortex/scATAC/rds/CONNS_ALL.rds 
+Mapped Enhlink universe file: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/benchmark_universe/20260912_132314_226759_v2/Enhlink_candidate_universe_with_reported_scores.tsv.gz 
+Enhlink directed-link table: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/standardized/20260912_132314_226759/Enhlink_directed_links.tsv 
+Five-method COUNT RDS: /home/yanzijun/ZF/scr/R1C3_benchmark/ArchR_benchmark/04_fiveMethods_COUNT.rds 
+Output directory: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2 
+
+============================================================
+02. BUILD 588,042 AND 207,422 SUBSETS
+============================================================
+Promoter-associated candidate pairs: 588042 
+Common Enhlink-emitted pairs: 207422 
+
+============================================================
+03. BUILD SIX-METHOD SCORE MATRIX
+============================================================
+Common-subset rows: 207422 
+
+============================================================
+04. CALCULATE COVERAGE AND COMMON-SUBSET METRICS
+============================================================
+           method n_universe n_scored coverage_fraction
+InferC     InferC     588042   588042         1.0000000
+Cicero     Cicero     588042   588042         1.0000000
+Pearson   Pearson     588042   588042         1.0000000
+Spearman Spearman     588042   588042         1.0000000
+ArchR       ArchR     588042   588041         0.9999983
+Enhlink   Enhlink     588042   207422         0.3527333
+           method                              cell_type n_pairs  spearman
+InferC     InferC Common_Enhlink_emitted_promoter_subset  207422 0.2063767
+Cicero     Cicero Common_Enhlink_emitted_promoter_subset  207422 0.1461330
+Pearson   Pearson Common_Enhlink_emitted_promoter_subset  207422 0.1345176
+Spearman Spearman Common_Enhlink_emitted_promoter_subset  207422 0.1334021
+ArchR       ArchR Common_Enhlink_emitted_promoter_subset  207422 0.1064929
+Enhlink   Enhlink Common_Enhlink_emitted_promoter_subset  207422 0.1132846
+        InferC     Cicero    Pearson   Spearman      ArchR    Enhlink
+AS  0.10400351 0.08360575 0.07592105 0.07166220 0.06799666 0.05561826
+MG  0.08248411 0.05764027 0.05889748 0.05656821 0.06849302 0.04230175
+NE  0.13616689 0.09182071 0.08682270 0.09805191 0.04846972 0.07971363
+NI  0.12351443 0.08398015 0.07729243 0.08135040 0.06108049 0.06995641
+OD  0.17279273 0.13300679 0.12343993 0.11467822 0.10508495 0.08783587
+OP  0.09989320 0.08539452 0.07662584 0.07364313 0.06181446 0.04918245
+ALL 0.20637668 0.14613296 0.13451764 0.13340207 0.10649293 0.11328456
+      method threshold metric n_pairs n_positive     value
+1     InferC         1  AUROC  207422     106559 0.6008985
+3     InferC         2  AUROC  207422      66311 0.6119286
+5     InferC         3  AUROC  207422      43989 0.6249070
+7     InferC         4  AUROC  207422      31101 0.6369294
+9     InferC         5  AUROC  207422      22971 0.6465287
+11    InferC         6  AUROC  207422      17616 0.6543772
+13    InferC         7  AUROC  207422      13839 0.6618478
+15    InferC         8  AUROC  207422      11147 0.6671952
+17    InferC         9  AUROC  207422       9125 0.6747753
+19    InferC        10  AUROC  207422       7619 0.6791865
+21    Cicero         1  AUROC  207422     106559 0.5652711
+23    Cicero         2  AUROC  207422      66311 0.5765005
+25    Cicero         3  AUROC  207422      43989 0.5883458
+27    Cicero         4  AUROC  207422      31101 0.6014430
+29    Cicero         5  AUROC  207422      22971 0.6114280
+31    Cicero         6  AUROC  207422      17616 0.6201840
+33    Cicero         7  AUROC  207422      13839 0.6294271
+35    Cicero         8  AUROC  207422      11147 0.6377721
+37    Cicero         9  AUROC  207422       9125 0.6471904
+39    Cicero        10  AUROC  207422       7619 0.6542575
+41   Pearson         1  AUROC  207422     106559 0.5627079
+43   Pearson         2  AUROC  207422      66311 0.5730402
+45   Pearson         3  AUROC  207422      43989 0.5849712
+47   Pearson         4  AUROC  207422      31101 0.5978780
+49   Pearson         5  AUROC  207422      22971 0.6090100
+51   Pearson         6  AUROC  207422      17616 0.6177786
+53   Pearson         7  AUROC  207422      13839 0.6265208
+55   Pearson         8  AUROC  207422      11147 0.6340110
+57   Pearson         9  AUROC  207422       9125 0.6431860
+59   Pearson        10  AUROC  207422       7619 0.6500753
+61  Spearman         1  AUROC  207422     106559 0.5624387
+63  Spearman         2  AUROC  207422      66311 0.5722679
+65  Spearman         3  AUROC  207422      43989 0.5839042
+67  Spearman         4  AUROC  207422      31101 0.5966656
+69  Spearman         5  AUROC  207422      22971 0.6068891
+71  Spearman         6  AUROC  207422      17616 0.6157438
+73  Spearman         7  AUROC  207422      13839 0.6245293
+75  Spearman         8  AUROC  207422      11147 0.6319943
+77  Spearman         9  AUROC  207422       9125 0.6410082
+79  Spearman        10  AUROC  207422       7619 0.6480844
+81     ArchR         1  AUROC  207422     106559 0.5480004
+83     ArchR         2  AUROC  207422      66311 0.5587637
+85     ArchR         3  AUROC  207422      43989 0.5696952
+87     ArchR         4  AUROC  207422      31101 0.5813491
+89     ArchR         5  AUROC  207422      22971 0.5905616
+91     ArchR         6  AUROC  207422      17616 0.5988990
+93     ArchR         7  AUROC  207422      13839 0.6072310
+95     ArchR         8  AUROC  207422      11147 0.6131434
+97     ArchR         9  AUROC  207422       9125 0.6215536
+99     ArchR        10  AUROC  207422       7619 0.6305096
+101  Enhlink         1  AUROC  207422     106559 0.5563008
+103  Enhlink         2  AUROC  207422      66311 0.5608716
+105  Enhlink         3  AUROC  207422      43989 0.5676948
+107  Enhlink         4  AUROC  207422      31101 0.5742315
+109  Enhlink         5  AUROC  207422      22971 0.5779441
+111  Enhlink         6  AUROC  207422      17616 0.5824115
+113  Enhlink         7  AUROC  207422      13839 0.5832994
+115  Enhlink         8  AUROC  207422      11147 0.5831130
+117  Enhlink         9  AUROC  207422       9125 0.5859089
+119  Enhlink        10  AUROC  207422       7619 0.5863766
+                 1         2         3         4         5         6         7
+InferC   0.6008985 0.6119286 0.6249070 0.6369294 0.6465287 0.6543772 0.6618478
+Cicero   0.5652711 0.5765005 0.5883458 0.6014430 0.6114280 0.6201840 0.6294271
+Pearson  0.5627079 0.5730402 0.5849712 0.5978780 0.6090100 0.6177786 0.6265208
+Spearman 0.5624387 0.5722679 0.5839042 0.5966656 0.6068891 0.6157438 0.6245293
+ArchR    0.5480004 0.5587637 0.5696952 0.5813491 0.5905616 0.5988990 0.6072310
+Enhlink  0.5563008 0.5608716 0.5676948 0.5742315 0.5779441 0.5824115 0.5832994
+                 8         9        10
+InferC   0.6671952 0.6747753 0.6791865
+Cicero   0.6377721 0.6471904 0.6542575
+Pearson  0.6340110 0.6431860 0.6500753
+Spearman 0.6319943 0.6410082 0.6480844
+ArchR    0.6131434 0.6215536 0.6305096
+Enhlink  0.5831130 0.5859089 0.5863766
+           method n_pairs n_loop       auc  loop_median nonloop_median
+InferC     InferC  207422   4494 0.6455449 0.4221044377    0.339602457
+Cicero     Cicero  207422   4494 0.6165098 0.0133825224    0.000000000
+Pearson   Pearson  207422   4494 0.6057565 0.1689113843    0.109626950
+Spearman Spearman  207422   4494 0.5963580 0.1576718504    0.108916909
+ArchR       ArchR  207422   4494 0.5883102 0.1782455943    0.082394602
+Enhlink   Enhlink  207422   4494 0.5770281 0.0000009425    0.000000375
+         sampled_nonloop_median median_difference
+InferC              0.337758836      0.0825019802
+Cicero              0.000000000      0.0133825224
+Pearson             0.112787875      0.0592844347
+Spearman            0.112054856      0.0487549415
+ArchR               0.075904208      0.0958509927
+Enhlink             0.000000376      0.0000005675
+FitHiC distribution plotting rows: 53928 
+
+============================================================
+05. SAVE OUTPUTS
+============================================================
+Coverage saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_panelA_coverage.tsv 
+Spearman saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_panelB_common_subset_Spearman.tsv 
+Threshold metrics saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_panelD_common_subset_countThreshold.tsv 
+FitHiC distribution saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_panelF_common_subset_FitHiC_distribution.tsv 
+FitHiC AUC saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_loop_common_subset_AUC.tsv 
+COUNT_ALL distribution saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_common_subset_COUNT_ALL_distribution.tsv 
+Common matrix saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_common_subset_score_matrix.rds 
+METHOD saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_common_subset_METHOD.rds 
+METHOD rank01 saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_common_subset_METHOD_rank01.rds 
+COUNT saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_common_subset_COUNT.rds 
+ID saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_common_subset_ID.rds 
+COR saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_common_subset_COR.rds 
+AUC saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_common_subset_AUC.rds 
+Summary saved to: /home/yanzijun/ZF/scr/R1C3_benchmark/Enhlink_benchmark/common_subset_metrics/20260912_132314_226759_v2/12_Enhlink_common_subset_metrics_summary.txt 
+
+============================================================
+12_Enhlink_common_subset_metrics.R FINISHED
+============================================================
+sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
